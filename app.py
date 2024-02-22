@@ -1,3 +1,4 @@
+import utils.session
 from asyncio import events
 from flask import Flask, request, jsonify, make_response
 from flask_sqlalchemy import SQLAlchemy
